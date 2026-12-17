@@ -38,6 +38,13 @@
 
 </div>
 
+<!-- Animasi 5 kata-kata bergantian setelah grafik kontribusi -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2400&pause=800&color=7B2CBF&center=true&vCenter=true&repeat=true&width=640&lines=Konsisten+Menulis+Kode+Setiap+Hari;Merapikan+Arsitektur+%26+Database;Belajar+Hal+Baru+%26+Terus+Berkembang;Membangun+Solusi+Web+Yang+Bermanfaat;Tetap+Fokus+%26+Nikmati+Prosesnya" alt="5 Kata-Kata Bergantian Setelah Grafik"/>
+</a>
+
+</div>
+
 ---
 
 ## 📊 Statistik & Kontribusi
