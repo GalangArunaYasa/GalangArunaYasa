@@ -2,6 +2,7 @@
 
 <div align="center">
 
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00C2D1&center=true&vCenter=true&repeat=true&width=620&lines=Full+Stack+Developer+%7C+Laravel+Enthusiast;Membangun+Aplikasi+Web+Modern+%26+Terstruktur;PHP+%E2%80%A2+Laravel+%E2%80%A2+MySQL+%E2%80%A2+JavaScript" alt="Typing SVG"/></a>
 
 <a href="https://www.linkedin.com/in/GalangArunaYasa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
