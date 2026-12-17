@@ -24,6 +24,7 @@
 </a>
 
 </div>
+<br/><br/>
 
 ---
 
@@ -35,16 +36,44 @@
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=php,laravel,html,css,js,bootstrap,github,vscode&theme=dark&perline=8" alt="PHP, Laravel, HTML, CSS, JavaScript, Bootstrap, GitHub, VS Code"/>
 </a>
-
 </div>
+<!-- Animasi 5 kata-kata bergantian setelah grafik kontribusi (versi SVG langsung / mudah di-edit teksnya) -->
+<div align="center">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 48" width="680" height="48">
+    <style>
+      .teks-animasi {
+        font-family: 'Fira Code', 'JetBrains Mono', Consolas, monospace;
+        font-size: 18px;
+        font-weight: 500;
+        fill: #9D4EDD;
+        text-anchor: middle;
+        dominant-baseline: middle;
+        opacity: 0;
+      }
+      /* Durasi total siklus: 15s (3 detik per kalimat x 5 kalimat) */
+      .baris-1 { animation: tampilBergantian 15s infinite 0s; }
+      .baris-2 { animation: tampilBergantian 15s infinite 3s; }
+      .baris-3 { animation: tampilBergantian 15s infinite 6s; }
+      .baris-4 { animation: tampilBergantian 15s infinite 9s; }
+      .baris-5 { animation: tampilBergantian 15s infinite 12s; }
 
-<!-- Animasi 5 kata-kata bergantian setelah grafik kontribusi -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2400&pause=800&color=7B2CBF&center=true&vCenter=true&repeat=true&width=640&lines=Konsisten+Menulis+Kode+Setiap+Hari;Merapikan+Arsitektur+%26+Database;Belajar+Hal+Baru+%26+Terus+Berkembang;Membangun+Solusi+Web+Yang+Bermanfaat;Tetap+Fokus+%26+Nikmati+Prosesnya" alt="5 Kata-Kata Bergantian Setelah Grafik"/>
-</a>
+      @keyframes tampilBergantian {
+        0%   { opacity: 0; transform: translateY(6px); }
+        6%   { opacity: 1; transform: translateY(0); }
+        18%  { opacity: 1; transform: translateY(0); }
+        24%  { opacity: 0; transform: translateY(-6px); }
+        100% { opacity: 0; transform: translateY(-6px); }
+      }
+    </style>
 
+    <!-- GANTI TEKS DI BAWAH INI SEBANYAK 5 BARIS SESUAI KEINGINANMU -->
+    <text x="340" y="24" class="teks-animasi baris-1">Konsisten Menulis Kode Setiap Hari</text>
+    <text x="340" y="24" class="teks-animasi baris-2">Merapikan Arsitektur &amp; Database</text>
+    <text x="340" y="24" class="teks-animasi baris-3">Belajar Hal Baru &amp; Terus Berkembang</text>
+    <text x="340" y="24" class="teks-animasi baris-4">Membangun Solusi Web Yang Bermanfaat</text>
+    <text x="340" y="24" class="teks-animasi baris-5">Tetap Fokus &amp; Nikmati Prosesnya</text>
+  </svg>
 </div>
-
 ---
 
 ## 📊 Statistik & Kontribusi
