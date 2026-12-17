@@ -22,7 +22,7 @@
 
 <br/><br/>
 
-<img src="./teks-animasi.svg" width="680" alt="Konsisten menulis kode, merapikan arsitektur, terus belajar, membangun solusi web, tetap fokus"/>
+<img src="./gemini-svg.svg" width="680" alt="Konsisten menulis kode, merapikan arsitektur, terus belajar, membangun solusi web, tetap fokus"/>
 
 <br/>
 
