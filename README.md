@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <!-- Badge tautan profil Instagram dengan animasi ikon -->
-<a href="https://instagram.com/GalangArunaYasa">
+<a href="https://instagram.com/garunayanza">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&logoAnimation=beat" alt="Instagram"/>
 </a>
 <!-- Badge tautan profil GitHub -->
