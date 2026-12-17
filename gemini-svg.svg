@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 60" width="680" height="60">
+  <style>
+    .text {
+      font-family: 'Fira Code', 'Segoe UI', Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      fill: #00F5FF;
+      text-anchor: middle;
+      opacity: 0;
+      animation: fadeCycle 15s infinite;
+    }
+    .t1 { animation-delay: 0s; }
+    .t2 { animation-delay: 3s; }
+    .t3 { animation-delay: 6s; }
+    .t4 { animation-delay: 9s; }
+    .t5 { animation-delay: 12s; }
+
+    @keyframes fadeCycle {
+      0%   { opacity: 0; transform: translateY(6px); }
+      5%   { opacity: 1; transform: translateY(0); }
+      18%  { opacity: 1; transform: translateY(0); }
+      22%  { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 0; }
+    }
+  </style>
+  <rect width="680" height="60" rx="10" fill="#0D1117" stroke="#7B2CBF" stroke-width="1.5" />
+  <text x="340" y="35" class="text t1">Konsisten menulis kode</text>
+  <text x="340" y="35" class="text t2">Merapikan arsitektur</text>
+  <text x="340" y="35" class="text t3">Terus belajar</text>
+  <text x="340" y="35" class="text t4">Membangun solusi web</text>
+  <text x="340" y="35" class="text t5">Tetap fokus</text>
+</svg>
